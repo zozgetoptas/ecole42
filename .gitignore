@@ -1,0 +1,4 @@
+*.o
+*.out
+a.out
+push_swap/checker_linux
