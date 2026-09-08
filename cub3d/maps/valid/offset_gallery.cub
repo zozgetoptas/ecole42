@@ -1,0 +1,14 @@
+C 17, 24, 46
+SO textures/south.xpm
+F 66, 54, 39
+EA textures/east.xpm
+NO textures/north.xpm
+WE textures/west.xpm
+
+   1111111
+   1000001
+1111000001
+10000S0001
+1000001111
+1000001
+1111111
