@@ -9,6 +9,9 @@ This repository is a portfolio of projects developed during the 42 curriculum. E
 | `libft/` | Libft | Reimplementation of selected standard C library functions and helper utilities | [libft/README.md](libft/README.md) |
 | `gnl/` | Get Next Line | File reading and line-based data handling | [gnl/README.md](gnl/README.md) |
 | `printf/` | Ft_printf | Custom implementation of `printf` | [printf/README.md](printf/README.md) |
+| `cpp00/` | C++ Module 00 | Introductory C++ exercises (classes, methods, basic OOP) | [cpp00/README.md](cpp00/README.md) |
+| `cpp01/` | C++ Module 01 | Memory allocation, references, pointers, and file streams | [cpp01/README.md](cpp01/README.md) |
+| `cpp02/` | C++ Module 02 | Ad-hoc polymorphism, operator overloading, and fixed-point numbers | [cpp02/README.md](cpp02/README.md) |
 | `pipex/` | Pipex | Building command pipelines with pipes and process handling | [pipex/README.md](pipex/README.md) |
 | `fractol/` | Fractol | Fractal rendering and visualisation with miniLibX | [fractol/README.md](fractol/README.md) |
 | `cub3d/` | cub3D | 3D maze rendering with raycasting, textured walls, and MiniLibX | [cub3d/README.md](cub3d/README.md) |
